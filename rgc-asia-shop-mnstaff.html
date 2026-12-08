@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>RGC Asia Shop | MNSTAFF</title>
+<style>
+:root{--bg:#0b1220;--panel:#131f32;--gold:#f5c451;--muted:#aab6c8;--white:#f7f9fc}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.5 Arial,sans-serif}
+header{padding:18px max(5%,calc((100% - 1120px)/2));display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #26344a}
+.brand{font-weight:900;letter-spacing:1px}.brand span{color:var(--gold)}
+nav a{color:#d8e0ec;text-decoration:none;margin-left:18px;font-size:14px}
+main{max-width:1120px;margin:auto;padding:36px 20px 70px}
+.hero{padding:54px 28px;border:1px solid #2b3b53;border-radius:22px;background:radial-gradient(circle at 85% 20%,#34435d 0,transparent 35%),linear-gradient(135deg,#17243a,#101827)}
+.tag{color:var(--gold);font-weight:bold;font-size:12px;letter-spacing:2px}
+h1{font-size:clamp(36px,7vw,64px);line-height:1.05;margin:12px 0}
+h1 span{color:var(--gold)}.hero p{color:#c1ccda;max-width:560px}
+.btn{display:inline-block;background:var(--gold);color:#151b25;padding:12px 19px;border-radius:9px;text-decoration:none;font-weight:800;margin-top:12px}
+section{margin-top:42px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px}
+h2{font-size:25px;margin:0}.section-head p,.muted{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.card{background:var(--panel);border:1px solid #29384e;border-radius:16px;padding:20px}
+.icon{font-size:30px}.card h3{margin:10px 0 4px}.card p{color:var(--muted);font-size:14px;margin:0}
+.notice{margin-top:24px;background:#17243a;border-left:3px solid var(--gold);padding:16px;border-radius:8px;color:#dce4ef}
+footer{border-top:1px solid #26344a;padding:26px 20px;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:700px){nav{display:none}.grid{grid-template-columns:1fr 1fr}.hero{padding:38px 22px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="brand">🦊 RGC <span>ASIA SHOP</span></div><nav><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<main>
+<div class="hero"><div class="tag">YOUR TRUSTED RGC MARKETPLACE</div><h1>RGC ASIA SHOP<br><span>MNSTAFF</span></h1><p>Explore RGC products and services in one place. Browse the shop and contact our team to place an order.</p><a class="btn" href="#products">EXPLORE PRODUCTS</a></div>
+<section id="products"><div class="section-head"><div><div class="tag">SHOP</div><h2>Our Products & Services</h2></div><p>Official shop catalogue</p></div>
+<div class="grid">
+<div class="card"><div class="icon">🦊</div><h3>Hero Skins</h3><p>Browse available hero skins and collections.</p></div>
+<div class="card"><div class="icon">🪙</div><h3>RGDs</h3><p>RGC digital currency services.</p></div>
+<div class="card"><div class="icon">🏆</div><h3>Global Rank</h3><p>Rank-related products and services.</p></div>
+<div class="card"><div class="icon">💎</div><h3>Diamond Member</h3><p>Membership options and benefits.</p></div>
+<div class="card"><div class="icon">👑</div><h3>LoD Patron</h3><p>LoD Patron membership services.</p></div>
+<div class="card"><div class="icon">🎮</div><h3>More Services</h3><p>Contact us for other RGC services.</p></div>
+</div>
+<div class="notice">Product prices, availability, payment methods and order links will be added after confirmation.</div>
+</section>
+<section id="about"><div class="tag">ABOUT US</div><h2>RGC Asia Shop — MNSTAFF</h2><p class="muted">A dedicated marketplace for RGC players across Asia.</p></section>
+<section id="contact"><div class="tag">CONTACT</div><h2>Need help or want to order?</h2><p class="muted">Our official contact links will be added here.</p></section>
+</main>
+<footer>© <span id="year"></span> RGC Asia Shop — MNSTAFF. All rights reserved.</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
