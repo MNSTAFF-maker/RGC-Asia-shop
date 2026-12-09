@@ -1,168 +1,88 @@
 
 <!DOCTYPE html>
-<html lang="mn">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090d16">
-<title>RGC Asia Shop | MNSTAFF</title>
+<title>RGC Asia Shop</title>
 <style>
 *{box-sizing:border-box}
-:root{--bg:#090d16;--panel:#131b2b;--gold:#e9bd55;--text:#f5f6fa;--muted:#9ba8bd}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
-a{text-decoration:none;color:inherit}
-header{background:#101827;border-bottom:1px solid #29344a;position:sticky;top:0;z-index:5}
-.nav{max-width:1150px;margin:auto;padding:17px 22px;display:flex;align-items:center;justify-content:space-between;gap:15px}
-.logo{font-size:23px;font-weight:900;letter-spacing:1px}
-.logo span{color:var(--gold)}
-nav{display:flex;gap:22px;font-size:14px;color:#c4ccda}
-nav a:hover{color:var(--gold)}
-.hero{max-width:1150px;margin:35px auto 25px;padding:65px 30px;border:1px solid #35415b;border-radius:18px;background:radial-gradient(ellipse at 80% 20%,#533b18 0%,transparent 45%),linear-gradient(120deg,#18243a,#0c111d);text-align:center}
-.tag{color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:3px}
-h1{font-size:clamp(35px,7vw,65px);margin:18px 0 12px}
-h1 span{color:var(--gold)}
-.hero p{color:#c3ccda;line-height:1.7}
-.btn{display:inline-block;background:var(--gold);color:#17120a;padding:13px 23px;border-radius:7px;font-weight:bold;margin-top:15px}
-.wrap{max-width:1150px;margin:auto;padding:20px 22px 55px}
-.section-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:35px 0 18px}
-.section-title h2{margin:0;font-size:24px}
-.section-title span{color:var(--gold);font-size:12px}
-.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
-.category{background:var(--panel);border:1px solid #29344a;border-radius:12px;padding:20px;text-align:center}
-.category b{display:block;margin-top:10px}
-.category .emoji{font-size:29px}
-.category small{color:var(--muted)}
-.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:var(--panel);border:1px solid #29344a;border-radius:13px;overflow:hidden}
-.card-top{height:125px;display:grid;place-items:center;background:linear-gradient(135deg,#202d45,#101827);font-size:45px}
-.card-body{padding:17px}
-.card h3{margin:0 0 9px;font-size:18px}
-.card p{font-size:13px;color:var(--muted);line-height:1.6;min-height:40px}
-.order{display:block;text-align:center;background:#25334a;color:white;padding:11px;border-radius:7px;font-size:13px;font-weight:bold;margin-top:15px}
-.order:hover{background:var(--gold);color:#17120a}
-.notice{margin-top:30px;padding:18px;background:#171f30;border-left:3px solid var(--gold);color:#c6cedb;border-radius:7px;font-size:13px;line-height:1.7}
-.contact{text-align:center;padding:35px 20px;background:linear-gradient(120deg,#17243a,#111827);border:1px solid #303e55;border-radius:14px;margin-top:40px}
-.contact h2{margin-top:0}
-footer{text-align:center;padding:28px;color:var(--muted);border-top:1px solid #29344a;font-size:12px}
-@media(max-width:650px){
-nav{gap:11px;font-size:12px}
-.nav{padding:14px}
-.logo{font-size:18px}
-.hero{margin:18px 12px;padding:45px 17px}
-.wrap{padding:12px 14px 40px}
-.categories{grid-template-columns:repeat(2,1fr)}
-.products{grid-template-columns:repeat(2,1fr);gap:10px}
-.card-top{height:100px}
-.card-body{padding:12px}
-.card h3{font-size:15px}
-}
-@media(max-width:390px){
-.products{grid-template-columns:1fr}
-}
+body{margin:0;background:#080808;color:#f5f5f5;font-family:Arial,sans-serif}
+header{text-align:center;padding:35px 15px;background:#111;border-bottom:2px solid #d4af37}
+header h1{color:#d4af37;font-size:34px;margin:0}
+header p{color:#bbb}
+nav{display:flex;justify-content:center;gap:12px;padding:18px;flex-wrap:wrap}
+button{background:#d4af37;color:#111;border:0;padding:12px 22px;border-radius:6px;font-weight:bold;cursor:pointer}
+button:hover{background:#f5d76e}
+.container{max-width:1100px;margin:auto;padding:15px}
+h2{text-align:center;color:#d4af37}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#151515;border:1px solid #5b4a1c;border-radius:10px;overflow:hidden;text-align:center;padding-bottom:18px}
+.card img{width:100%;height:190px;object-fit:cover;background:#222}
+.card h3{color:#f1d36b}
+.price{font-size:22px;color:#d4af37;font-weight:bold}
+.order{display:inline-block;background:#20c767;color:#07190d;text-decoration:none;padding:12px 20px;border-radius:6px;font-weight:bold}
+.order:hover{background:#48e887}
+footer{text-align:center;padding:25px;color:#999;border-top:1px solid #444;margin-top:35px}
+.hidden{display:none}
 </style>
 </head>
 <body>
+
 <header>
-<div class="nav">
-<div class="logo">RGC <span>ASIA SHOP</span></div>
-<nav>
-<a href="#home">HOME</a>
-<a href="#products">SHOP</a>
-<a href="#contact">CONTACT</a>
-</nav>
-</div>
+<h1>RGC ASIA SHOP</h1>
+<p>Premium DOTA & LoD Skins</p>
+<p>Fast Order • Safe Trade • Best Service</p>
 </header>
-<section class="hero" id="home">
-<div class="tag">YOUR TRUSTED RGC MARKETPLACE</div>
-<h1>RGC ASIA <span>SHOP</span></h1>
-<p>Premium Gaming Services & Digital Memberships</p>
-<p>Welcome to MNSTAFF official shop.</p>
-<a class="btn" href="#products">EXPLORE SHOP →</a>
-</section>
-<main class="wrap">
-<div class="section-title">
-<h2>Shop Categories</h2>
-<span>MNSTAFF MARKETPLACE</span>
+
+<nav>
+<button onclick="filterItems('ALL')">ALL</button>
+<button onclick="filterItems('DOTA')">DOTA</button>
+<button onclick="filterItems('LOD')">LoD</button>
+</nav>
+
+<div class="container">
+<h2>AVAILABLE SKINS</h2>
+<div class="products" id="products">
+
+<div class="card" data-game="DOTA">
+<img src="images/universe-devourer.jpg" alt="Universe Devourer" onerror="this.style.display='none'">
+<h3>#1003 Universe Devourer</h3>
+<p class="price">$50 USD</p>
+<a class="order" href="https://wa.me/97699339681?text=Hello%20RGC%20Asia%20Shop%2C%20I%20want%20to%20order%20%231003%20Universe%20Devourer%20-%20%2450" target="_blank" rel="noopener">ORDER NOW</a>
 </div>
-<div class="categories">
-<div class="category"><div class="emoji">🧸</div><b>Hero Skins</b><small>Premium skins</small></div>
-<div class="category"><div class="emoji">💰</div><b>RGDs</b><small>RGC digital currency</small></div>
-<div class="category"><div class="emoji">🏆</div><b>Global Ranks</b><small>Rank-related services</small></div>
-<div class="category"><div class="emoji">👑</div><b>Diamond Member</b><small>Premium membership</small></div>
-<div class="category"><div class="emoji">💎</div><b>LoD Patron</b><small>Patron membership</small></div>
-<div class="category"><div class="emoji">🎮</div><b>More Services</b><small>Other gaming services</small></div>
+
+<div class="card" data-game="DOTA">
+<img src="images/lich-king.jpg" alt="Lich King" onerror="this.style.display='none'">
+<h3>#111 Lich King</h3>
+<p class="price">$13 USD</p>
+<a class="order" href="https://wa.me/97699339681?text=Hello%20RGC%20Asia%20Shop%2C%20I%20want%20to%20order%20%23111%20Lich%20King%20-%20%2413" target="_blank" rel="noopener">ORDER NOW</a>
 </div>
-<div class="section-title" id="products">
-<h2>Featured Services</h2>
-<span>RGC ASIA</span>
+
+<div class="card" data-game="LOD">
+<img src="images/pugna-pumpkinhead.jpg" alt="Pugna Pumpkinhead" onerror="this.style.display='none'">
+<h3>#115 Pugna Pumpkinhead</h3>
+<p class="price">$13 USD</p>
+<a class="order" href="https://wa.me/97699339681?text=Hello%20RGC%20Asia%20Shop%2C%20I%20want%20to%20order%20%23115%20Pugna%20Pumpkinhead%20-%20%2413" target="_blank" rel="noopener">ORDER NOW</a>
 </div>
-<div class="products">
-<div class="card">
-<div class="card-top">🧸</div>
-<div class="card-body">
-<h3>Hero Skins</h3>
-<p>Browse available hero skins for RGC players.</p>
-<a class="order" href="https://www.facebook.com/b.otgontulga.163664">ORDER NOW →</a>
-</div>
-</div>
-<div class="card">
-<div class="card-top">💰</div>
-<div class="card-body">
-<h3>RGDs</h3>
-<p>RGC digital currency services and inquiries.</p>
-<a class="order" href="https://www.facebook.com/b.otgontulga.163664">ORDER NOW →</a>
+
 </div>
 </div>
-<div class="card">
-<div class="card-top">🏆</div>
-<div class="card-body">
-<h3>Global Ranks</h3>
-<p>Rank-related products and services.</p>
-<a class="order" href="https://www.facebook.com/b.otgontulga.163664">ORDER NOW →</a>
-</div>
-</div>
-<div class="card">
-<div class="card-top">👑</div>
-<div class="card-body">
-<h3>Diamond Member</h3>
-<p>Membership options and availability.</p>
-<a class="order" href="https://www.facebook.com/b.otgontulga.163664">ORDER NOW →</a>
-</div>
-</div>
-<div class="card">
-<div class="card-top">💎</div>
-<div class="card-body">
-<h3>LoD Patron</h3>
-<p>LoD Patron membership services.</p>
-<a class="order" href="https://www.facebook.com/b.otgontulga.163664">ORDER NOW →</a>
-</div>
-</div>
-<div class="card">
-<div class="card-top">🎮</div>
-<div class="card-body">
-<h3>More Services</h3>
-<p>Contact us for other RGC services.</p>
-<a class="order" href="https://www.facebook.com/b.otgontulga.163664">CONTACT US →</a>
-</div>
-</div>
-</div>
-<div class="notice">
-<strong>IMPORTANT NOTICE</strong><br>
-Product prices, availability, payment methods and order details will be confirmed directly with MNSTAFF.
-</div>
-<section class="contact" id="contact">
-<div class="tag">NEED HELP?</div>
-<h2>CONTACT MNSTAFF</h2>
-<p>Need help or want to order?</p>
-<a class="btn" href="https://www.facebook.com/b.otgontulga.163664">MESSAGE ON FACEBOOK</a>
-</section>
-</main>
+
 <footer>
-<strong>RGC Asia Shop – MNSTAFF</strong><br>
-All rights reserved. © <span id="year"></span>
+<p>RGC ASIA SHOP</p>
+<p>Contact & Orders via WhatsApp</p>
+<a class="order" href="https://wa.me/97699339681?text=Hello%20RGC%20Asia%20Shop" target="_blank" rel="noopener">CONTACT US</a>
+<p>© 2026 RGC Asia Shop</p>
 </footer>
+
 <script>
-document.getElementById("year").textContent=new Date().getFullYear();
+function filterItems(game){
+  document.querySelectorAll('.card').forEach(function(card){
+    card.classList.toggle('hidden',game!=='ALL' && card.dataset.game!==game);
+  });
+}
 </script>
+
 </body>
 </html>
