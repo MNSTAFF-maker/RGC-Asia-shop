@@ -1,21 +1,494 @@
-<!doctype html>
-<html lang="mn">
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#08090d">
-<title>RGC Asia Skin Shop | MNSTAFF</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080a0d">
+<title>RGC SKIN SHOP | MNSTAFF</title>
+
 <style>
-:root{--bg:#08090d;--panel:#11131a;--panel2:#171923;--gold:#d9b45b;--gold2:#f4df9a;--muted:#a4a7b2;--line:rgba(217,180,91,.22);--white:#f7f4eb}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#302516 0,transparent 42%),var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif}a{color:inherit;text-decoration:none}.topline{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}header{position:sticky;top:0;z-index:10;background:rgba(8,9,13,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{max-width:1180px;margin:auto;padding:17px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:13px}.emblem{width:43px;height:43px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold2);font-weight:900;font-size:21px;box-shadow:0 0 22px #d9b45b22}.brand strong{font-size:21px;letter-spacing:2px}.brand strong span{color:var(--gold2)}.brand small{display:block;color:#b9a36b;font-size:10px;letter-spacing:4px;margin-top:4px}nav{display:flex;gap:27px;color:#d0c9b8;font-size:12px;letter-spacing:1.5px}nav a:hover{color:var(--gold2)}.hero{max-width:1180px;margin:38px auto 0;padding:76px 24px 66px;text-align:center;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:linear-gradient(120deg,#17130d 0%,#11131a 48%,#1c1710 100%)}.hero:before,.hero:after{content:"";position:absolute;width:250px;height:250px;border:1px solid #d9b45b22;border-radius:50%;top:-120px}.hero:before{left:-100px}.hero:after{right:-100px}.eyebrow{color:var(--gold2);font-size:11px;letter-spacing:5px;font-weight:800}.hero h1{font-size:clamp(38px,8vw,76px);letter-spacing:2px;margin:19px 0 10px;line-height:1}.hero h1 span{color:var(--gold2);text-shadow:0 0 30px #d9b45b33}.hero p{color:#b9bac2;line-height:1.8;max-width:600px;margin:16px auto}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:5px;background:linear-gradient(120deg,#b88d36,#f0d98d);color:#17130a;font-weight:900;font-size:12px;letter-spacing:1px;margin-top:14px;box-shadow:0 8px 28px #d9b45b22;transition:.2s}.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}.wrap{max-width:1180px;margin:auto;padding:20px 22px 70px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 45px}.stat{border:1px solid var(--line);background:#101117;padding:17px;text-align:center;border-radius:9px}.stat b{display:block;color:var(--gold2);font-size:13px;letter-spacing:1px}.stat small{display:block;color:var(--muted);font-size:11px;margin-top:6px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:45px 0 19px}.section-head h2{font-size:25px;margin:0;letter-spacing:1px}.section-head p{font-size:11px;color:var(--gold);letter-spacing:2px;margin:0}.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.category{padding:20px;border:1px solid var(--line);background:linear-gradient(140deg,#171820,#101117);border-radius:9px}.category b{display:block;margin:8px 0 5px}.category small{color:var(--muted)}.category i{font-style:normal;font-size:23px}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{overflow:hidden;border:1px solid var(--line);border-radius:10px;background:linear-gradient(145deg,#171923,#0e1016);transition:.25s}.card:hover{transform:translateY(-5px);border-color:#d9b45b88;box-shadow:0 15px 35px #0008}.photo{height:190px;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#58431d,#171923 60%,#0e1016);color:#d9b45b;font-size:13px;letter-spacing:2px;position:relative}.photo img{width:100%;height:100%;object-fit:cover;display:block}.photo em{position:absolute;left:12px;top:12px;font-style:normal;background:#090a0dcc;border:1px solid var(--line);padding:6px 9px;color:var(--gold2);font-size:10px}.cardbody{padding:17px}.kind{font-size:10px;color:var(--gold);letter-spacing:2px}.card h3{font-size:18px;margin:9px 0}.desc{font-size:12px;line-height:1.6;color:var(--muted);min-height:38px}.price{display:flex;align-items:baseline;gap:8px;margin:17px 0 5px}.price strong{font-size:27px;color:var(--gold2)}.price small{font-size:10px;color:var(--muted);letter-spacing:1px}.order{display:block;text-align:center;border:1px solid var(--gold);padding:12px;border-radius:5px;color:var(--gold2);font-size:11px;font-weight:900;letter-spacing:1px;margin-top:14px}.order:hover{background:var(--gold);color:#15110a}.hint{border:1px solid var(--line);border-left:3px solid var(--gold);padding:17px 19px;margin-top:28px;border-radius:6px;color:#c3c0b8;background:#11131a;font-size:12px;line-height:1.8}.contact{margin-top:45px;padding:38px 20px;text-align:center;border:1px solid var(--line);border-radius:12px;background:radial-gradient(ellipse at center,#302516,#11131a 65%)}.contact h2{margin:12px 0}.contact p{color:var(--muted);font-size:13px}.wa{background:#1d9b61;color:white;box-shadow:0 8px 28px #1d9b6130}.wa:hover{background:#24b875;color:white}footer{text-align:center;border-top:1px solid var(--line);padding:25px;color:#777b86;font-size:11px;letter-spacing:1px}
-@media(max-width:760px){.nav{padding:13px 15px}.brand strong{font-size:16px}.brand small{font-size:8px;letter-spacing:3px}nav{gap:12px;font-size:10px}.hero{margin:17px 12px 0;padding:54px 17px}.wrap{padding:12px 14px 50px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.photo{height:135px}.cardbody{padding:12px}.card h3{font-size:15px}.price strong{font-size:22px}.categories{grid-template-columns:repeat(2,1fr)}.section-head h2{font-size:21px}.stats{gap:7px}.stat{padding:13px 5px}.stat b{font-size:11px}.stat small{font-size:9px}}
-@media(max-width:390px){nav{gap:8px;font-size:9px}.products{grid-template-columns:1fr}.photo{height:190px}}
-</style></head>
-<body><div class="topline"></div><header><div class="nav"><a class="brand" href="#home"><div class="emblem">R</div><div><strong>RGC <span>ASIA SHOP</span></strong><small>DOTA 1 COLLECTION</small></div></a><nav><a href="#home">HOME</a><a href="#categories">CATEGORIES</a><a href="#shop">SHOP</a><a href="#contact">CONTACT</a></nav></div></header>
-<section class="hero" id="home"><div class="eyebrow">THE PREMIUM DOTA 1 MARKETPLACE</div><h1>RGC <span>SKIN SHOP</span></h1><p>Rare hero skins, LoD collections and exclusive RGC services.<br>Choose your item and order directly through WhatsApp.</p><a class="btn" href="#shop">EXPLORE COLLECTION ↓</a></section>
-<main class="wrap"><div class="stats"><div class="stat"><b>✦ PREMIUM COLLECTION</b><small>Curated Dota 1 items</small></div><div class="stat"><b>⚔ DOTA 1 & LoD</b><small>Classic gaming collection</small></div><div class="stat"><b>◉ DIRECT ORDER</b><small>WhatsApp support</small></div></div>
-<div class="section-head" id="categories"><div><p>DISCOVER</p><h2>SHOP CATEGORIES</h2></div><p>MNSTAFF MARKETPLACE</p></div><div class="categories"><div class="category"><i>⚔</i><b>Hero Skins</b><small>Premium hero collections</small></div><div class="category"><i>◆</i><b>RGDs</b><small>RGC digital currency</small></div><div class="category"><i>♛</i><b>Global Ranks</b><small>Rank-related services</small></div><div class="category"><i>♕</i><b>Diamond Member</b><small>Premium membership</small></div><div class="category"><i>✧</i><b>LoD Patron</b><small>Patron membership</small></div><div class="category"><i>◈</i><b>More Services</b><small>Other gaming services</small></div></div>
-<div class="section-head" id="shop"><div><p>FEATURED ITEMS</p><h2>THE COLLECTION</h2></div><p>ORDER VIA WHATSAPP</p></div><div class="products">
-<div class="card"><div class="photo"><em>RGC SKIN</em>ADD SKIN PHOTO</div><div class="cardbody"><div class="kind">HERO SKIN COLLECTION</div><h3>Skin name goes here</h3><p class="desc">Add hero name, skin details and game compatibility here.</p><div class="price"><strong>—</strong><small>PRICE / USD</small></div><a class="order" href="https://wa.me/97699339681?text=Hello%2C%20I%20want%20to%20order%3A%20Skin%20name">ORDER VIA WHATSAPP ↗</a></div></div>
-<div class="card"><div class="photo"><em>RGC SKIN</em>ADD SKIN PHOTO</div><div class="cardbody"><div class="kind">HERO SKIN COLLECTION</div><h3>Skin name goes here</h3><p class="desc">Add hero name, skin details and game compatibility here.</p><div class="price"><strong>—</strong><small>PRICE / USD</small></div><a class="order" href="https://wa.me/97699339681?text=Hello%2C%20I%20want%20to%20order%3A%20Skin%20name">ORDER VIA WHATSAPP ↗</a></div></div>
-<div class="card"><div class="photo"><em>RGC SKIN</em>ADD SKIN PHOTO</div><div class="cardbody"><div class="kind">HERO SKIN COLLECTION</div><h3>Skin name goes here</h3><p class="desc">Add hero name, skin details and game compatibility here.</p><div class="price"><strong>—</strong><small>PRICE / USD</small></div><a class="order" href="https://wa.me/97699339681?text=Hello%2C%20I%20want%20to%20order%3A%20Skin%20name">ORDER VIA WHATSAPP ↗</a></div></div>
-</div><div class="hint"><b style="color:var(--gold2)">SHOP UPDATE</b><br>Skin зураг, нэр, тайлбар болон үнийг оруулсны дараа бараа бүрийн захиалгын товч WhatsApp чат нээнэ. Үнэ болон бэлэн эсэхийг захиалга баталгаажуулахдаа тохирно.</div>
-<section class="contact" id="contact"><div class="eyebrow">NEED HELP?</div><h2>CONTACT MNSTAFF</h2><p>Questions, custom requests or want to order?</p><a class="btn wa" href="https://wa.me/97699339681?text=Hello%20MNSTAFF%2C%20I%20have%20a%20question%20about%20RGC%20Asia%20Shop.">✆ CHAT ON WHATSAPP</a></section></main><footer><b>RGC ASIA SKIN SHOP — MNSTAFF</b><br><br>© <span id="year"></span> ALL RIGHTS RESERVED</footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+*{box-sizing:border-box}
+:root{
+ --bg:#080a0d;
+ --panel:#11151b;
+ --gold:#e6c46b;
+ --text:#f5f1e7;
+ --muted:#969ba4;
+ --line:#292c32;
+ --green:#20c66b;
+}
+body{
+ margin:0;
+ background:var(--bg);
+ color:var(--text);
+ font-family:Arial,sans-serif;
+}
+a{text-decoration:none;color:inherit}
+header{
+ background:#080a0d;
+ border-bottom:1px solid var(--line);
+ position:sticky;top:0;z-index:10;
+}
+.nav{
+ max-width:1200px;
+ margin:auto;
+ padding:17px 22px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:15px;
+}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px}
+.logo span{color:var(--gold)}
+.subtitle{
+ color:var(--gold);
+ font-size:10px;
+ letter-spacing:4px;
+ margin-top:5px;
+}
+nav{display:flex;gap:25px;font-size:13px;color:#ccc}
+nav a:hover{color:var(--gold)}
+.hero{
+ max-width:1200px;
+ margin:20px auto;
+ padding:65px 25px;
+ text-align:center;
+ background:
+ radial-gradient(ellipse at 80% 20%,#59431d 0%,transparent 45%),
+ linear-gradient(120deg,#151b22,#080a0d);
+ border:1px solid #35302a;
+}
+.tag{
+ color:var(--gold);
+ letter-spacing:4px;
+ font-size:11px;
+ font-weight:bold;
+}
+.hero h1{
+ font-size:clamp(35px,7vw,68px);
+ margin:20px 0;
+}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#b9bec7;line-height:1.8}
+.btn{
+ display:inline-block;
+ background:var(--gold);
+ color:#15120b;
+ padding:15px 27px;
+ font-weight:900;
+ margin-top:18px;
+ border-radius:3px;
+}
+.btn:hover{background:#f5d98b}
+.wrap{
+ max-width:1200px;
+ margin:auto;
+ padding:15px 22px 60px;
+}
+.section-title{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ margin:40px 0 20px;
+ gap:10px;
+}
+.section-title h2{font-size:25px;margin:0}
+.section-title span{font-size:11px;color:var(--gold)}
+.filters{
+ display:flex;
+ flex-wrap:wrap;
+ gap:9px;
+ margin-bottom:20px;
+}
+.filter{
+ border:1px solid #444;
+ background:#11151b;
+ color:#ddd;
+ padding:10px 17px;
+ cursor:pointer;
+ font-weight:bold;
+ border-radius:3px;
+}
+.filter.active,.filter:hover{
+ background:var(--gold);
+ color:#111;
+ border-color:var(--gold);
+}
+.products{
+ display:grid;
+ grid-template-columns:repeat(2,1fr);
+ gap:17px;
+}
+.card{
+ display:grid;
+ grid-template-columns:40% 60%;
+ min-width:0;
+ background:linear-gradient(130deg,#131920,#0c1015);
+ border:1px solid #30343b;
+ overflow:hidden;
+ transition:.2s;
+}
+.card:hover{
+ border-color:var(--gold);
+ transform:translateY(-2px);
+}
+.product-image{
+ position:relative;
+ min-height:230px;
+ display:grid;
+ place-items:center;
+ background:#171c23;
+ overflow:hidden;
+}
+.product-image img{
+ width:100%;
+ height:100%;
+ min-height:230px;
+ object-fit:cover;
+ position:absolute;
+ inset:0;
+}
+.image-fallback{
+ font-size:45px;
+ color:var(--gold);
+}
+.number{
+ position:absolute;
+ top:12px;
+ left:10px;
+ background:#0b0d10;
+ border:1px solid var(--gold);
+ color:var(--gold);
+ padding:7px 9px;
+ font-size:12px;
+ font-weight:bold;
+ z-index:2;
+}
+.exclusive{
+ position:absolute;
+ top:12px;
+ right:0;
+ background:var(--gold);
+ color:#111;
+ padding:7px 10px;
+ font-size:10px;
+ font-weight:bold;
+}
+.card-body{
+ padding:19px 15px;
+ display:flex;
+ flex-direction:column;
+ min-width:0;
+}
+.type{
+ color:var(--gold);
+ font-size:10px;
+ font-weight:bold;
+ letter-spacing:2px;
+ text-transform:uppercase;
+}
+.card h3{
+ font-size:21px;
+ line-height:1.25;
+ margin:15px 0;
+}
+.info{
+ border-top:1px solid #292d33;
+ border-bottom:1px solid #292d33;
+ padding:13px 0;
+ margin-top:auto;
+}
+.info small{
+ display:block;
+ color:#858c96;
+ font-size:10px;
+ font-weight:bold;
+ letter-spacing:2px;
+ margin-bottom:7px;
+}
+.info p{font-size:14px;margin:0;color:#d0d4db}
+.price-row{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ gap:8px;
+ margin-top:15px;
+}
+.price{
+ color:var(--gold);
+ font-size:30px;
+ font-weight:900;
+ white-space:nowrap;
+}
+.price small{
+ font-size:10px;
+ color:#aaa;
+}
+.tags{display:flex;gap:5px}
+.tags span{
+ border:1px solid #3a3d43;
+ padding:7px;
+ font-size:10px;
+ color:#c2c5ca;
+}
+.order{
+ display:block;
+ background:#1b222a;
+ border:1px solid #46413a;
+ text-align:center;
+ padding:12px;
+ margin-top:15px;
+ color:var(--gold);
+ font-weight:bold;
+ font-size:12px;
+ letter-spacing:1px;
+}
+.order:hover{
+ background:var(--gold);
+ color:#111;
+}
+.empty{
+ display:none;
+ text-align:center;
+ color:var(--muted);
+ padding:30px;
+}
+.notice{
+ background:#15191f;
+ border-left:3px solid var(--gold);
+ padding:19px;
+ margin-top:35px;
+ color:#aeb5c0;
+ font-size:13px;
+ line-height:1.8;
+}
+.contact{
+ text-align:center;
+ padding:40px 15px;
+ margin-top:35px;
+ background:linear-gradient(120deg,#171e28,#0d1118);
+ border:1px solid #38332a;
+}
+.contact h2{font-size:27px}
+.whatsapp{
+ display:inline-block;
+ background:#168c50;
+ color:white;
+ padding:15px 25px;
+ margin-top:15px;
+ font-weight:bold;
+ border-radius:4px;
+}
+.whatsapp:hover{background:#20b967}
+footer{
+ text-align:center;
+ padding:30px;
+ border-top:1px solid var(--line);
+ color:#777;
+ font-size:12px;
+ line-height:2;
+}
+@media(max-width:700px){
+ .nav{padding:14px}
+ .logo{font-size:20px}
+ nav{gap:12px;font-size:11px}
+ .hero{margin:12px;padding:45px 15px}
+ .wrap{padding:12px 12px 40px}
+ .products{grid-template-columns:1fr}
+ .card{grid-template-columns:39% 61%}
+ .product-image,.product-image img{min-height:220px}
+ .card-body{padding:14px 11px}
+ .card h3{font-size:17px}
+ .price{font-size:25px}
+}
+@media(max-width:360px){
+ .nav{flex-wrap:wrap}
+ nav{width:100%;justify-content:space-between}
+ .card{grid-template-columns:36% 64%}
+ .card h3{font-size:15px}
+ .product-image,.product-image img{min-height:200px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="nav">
+  <div>
+   <div class="logo">RGC <span>SKIN SHOP</span></div>
+   <div class="subtitle">DOTA 1 COLLECTION</div>
+  </div>
+  <nav>
+   <a href="#home">HOME</a>
+   <a href="#products">SHOP</a>
+   <a href="#contact">CONTACT</a>
+  </nav>
+ </div>
+</header>
+
+<section class="hero" id="home">
+ <div class="tag">PREMIUM RGC SKIN COLLECTION</div>
+ <h1>RGC <span>SKIN SHOP</span></h1>
+ <p>Exclusive DOTA 1 & LoD Hero Skins</p>
+ <p>Welcome to MNSTAFF official skin marketplace.</p>
+ <a class="btn" href="#products">EXPLORE COLLECTION →</a>
+</section>
+
+<main class="wrap">
+
+ <div class="section-title">
+  <h2>Hero Skin Collection</h2>
+  <span>MNSTAFF MARKETPLACE</span>
+ </div>
+
+ <div class="filters">
+  <button class="filter active" data-filter="ALL">ALL SKINS</button>
+  <button class="filter" data-filter="DOTA">DOTA</button>
+  <button class="filter" data-filter="LOD">LOD</button>
+ </div>
+
+ <div class="products" id="product-list">
+
+  <!-- PRODUCT 1 -->
+  <article class="card" data-game="DOTA LOD">
+   <div class="product-image">
+    <div class="number">#1003</div>
+    <div class="exclusive">✦ EXCLUSIVE</div>
+    <div class="image-fallback">🎮</div>
+    <img src="images/universe-devourer.jpg"
+         alt="Universe Devourer"
+         onerror="this.style.display='none'">
+   </div>
+   <div class="card-body">
+    <div class="type">INTELLIGENCE COLLECTION</div>
+    <h3>#1003 UNIVERSE DEVOURER</h3>
+    <div class="info">
+     <small>WORKS ON</small>
+     <p>Enigma</p>
+     <br>
+     <small>AVAILABLE SINCE</small>
+     <p>DotA 6.90b1 • LoD 6.89s</p>
+    </div>
+    <div class="price-row">
+     <div class="price">$50 <small>USD</small></div>
+     <div class="tags"><span>DOTA</span><span>LOD</span></div>
+    </div>
+    <a class="order" href="https://wa.me/97699339681?text=Hello%20MNSTAFF!%20I%20want%20to%20order%20Universe%20Devourer%20%235003.%20Price%3A%20%2450%20USD" target="_blank" rel="noopener">ORDER ON WHATSAPP →</a>
+   </div>
+  </article>
+
+  <!-- PRODUCT 2 -->
+  <article class="card" data-game="DOTA LOD">
+   <div class="product-image">
+    <div class="number">#111</div>
+    <div class="image-fallback">🎮</div>
+    <img src="images/lich-king.jpg"
+         alt="Lich King"
+         onerror="this.style.display='none'">
+   </div>
+   <div class="card-body">
+    <div class="type">INTELLIGENCE COLLECTION</div>
+    <h3>#111 LICH KING</h3>
+    <div class="info">
+     <small>WORKS ON</small>
+     <p>Lich</p>
+     <br>
+     <small>AVAILABLE SINCE</small>
+     <p>DotA 6.90b1 • LoD 6.92x</p>
+    </div>
+    <div class="price-row">
+     <div class="price">$13 <small>USD</small></div>
+     <div class="tags"><span>DOTA</span><span>LOD</span></div>
+    </div>
+    <a class="order" href="https://wa.me/97699339681?text=Hello%20MNSTAFF!%20I%20want%20to%20order%20Lich%20King%20%23111.%20Price%3A%20%2413%20USD" target="_blank" rel="noopener">ORDER ON WHATSAPP →</a>
+   </div>
+  </article>
+
+  <!-- PRODUCT 3 -->
+  <article class="card" data-game="DOTA LOD">
+   <div class="product-image">
+    <div class="number">#115</div>
+    <div class="image-fallback">🎮</div>
+    <img src="images/pugna-pumpkinhead.jpg"
+         alt="Pugna Pumpkinhead"
+         onerror="this.style.display='none'">
+   </div>
+   <div class="card-body">
+    <div class="type">INTELLIGENCE COLLECTION</div>
+    <h3>#115 PUGNA PUMPKINHEAD</h3>
+    <div class="info">
+     <small>WORKS ON</small>
+     <p>Oblivion</p>
+     <br>
+     <small>AVAILABLE SINCE</small>
+     <p>DotA 6.90b1 • LoD 6.92x</p>
+    </div>
+    <div class="price-row">
+     <div class="price">$13 <small>USD</small></div>
+     <div class="tags"><span>DOTA</span><span>LOD</span></div>
+    </div>
+    <a class="order" href="https://wa.me/97699339681?text=Hello%20MNSTAFF!%20I%20want%20to%20order%20Pugna%20Pumpkinhead%20%23115.%20Price%3A%20%2413%20USD" target="_blank" rel="noopener">ORDER ON WHATSAPP →</a>
+   </div>
+  </article>
+
+ </div>
+
+ <div class="empty" id="empty">No skins found.</div>
+
+ <div class="notice">
+  <strong style="color:var(--gold)">IMPORTANT NOTICE</strong><br>
+  All prices are displayed in USD.
+  Product availability and order details will be confirmed directly with MNSTAFF through WhatsApp.
+ </div>
+
+ <section class="contact" id="contact">
+  <div class="tag">NEED HELP?</div>
+  <h2>CONTACT MNSTAFF</h2>
+  <p>Questions about skins or want to order?</p>
+  <a class="whatsapp"
+     href="https://wa.me/97699339681?text=Hello%20MNSTAFF!%20I%20have%20a%20question%20about%20RGC%20skins."
+     target="_blank" rel="noopener">
+     ☎ CHAT ON WHATSAPP
+  </a>
+ </section>
+
+</main>
+
+<footer>
+ <strong>RGC SKIN SHOP – MNSTAFF</strong><br>
+ DOTA 1 COLLECTION<br>
+ All rights reserved. © <span id="year"></span>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+ new Date().getFullYear();
+
+const filters = document.querySelectorAll(".filter");
+const cards = document.querySelectorAll(".card");
+const empty = document.getElementById("empty");
+
+filters.forEach(button => {
+ button.addEventListener("click", () => {
+  filters.forEach(item => item.classList.remove("active"));
+  button.classList.add("active");
+
+  const selected = button.dataset.filter;
+  let visible = 0;
+
+  cards.forEach(card => {
+   const games = card.dataset.game.split(" ");
+   const show = selected === "ALL" || games.includes(selected);
+   card.style.display = show ? "grid" : "none";
+   if(show) visible++;
+  });
+
+  empty.style.display = visible ? "none" : "block";
+ });
+});
+</script>
+
+</body>
+</html>
