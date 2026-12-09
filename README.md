@@ -1,2 +1,2 @@
-# RGC-Asia-shop
-RGC Asia shop-MNSTAFF
+# rgcskinshop
+RGC Official Skin Shop
